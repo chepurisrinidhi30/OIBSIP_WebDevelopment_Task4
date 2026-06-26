@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Personal Safe Vault Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="welcome-card">
+
+<h1 id="welcomeUser">
+Welcome 👋
+</h1>
+
+<p id="lastLogin">
+Last Login: --
+</p>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h2 id="noteCount">0</h2>
+<p>Notes</p>
+</div>
+
+<div class="stat-card">
+<h2 id="recordCount">0</h2>
+<p>Records</p>
+</div>
+
+<div class="stat-card">
+<h2 id="importantCount">0</h2>
+<p>Important</p>
+</div>
+
+</div>
+
+<div class="search-section">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search notes and records...">
+
+</div>
+
+<br>
+
+<!-- NOTES SECTION -->
+
+<div class="feature-card">
+
+<h2>📝 Notes Manager</h2>
+
+<br>
+
+<input
+type="text"
+id="noteTitle"
+placeholder="Note Title">
+
+<br><br>
+
+<textarea
+id="noteDescription"
+placeholder="Write your note here..."
+rows="5"
+style="width:100%;padding:15px;border:1px solid #ddd;border-radius:12px;"></textarea>
+
+<br><br>
+
+<button
+class="btn-primary"
+onclick="addNote()">
+Add Note
+</button>
+
+<br><br>
+
+<div id="notesContainer">
+
+</div>
+
+</div>
+
+<br><br>
+
+<!-- RECORDS SECTION -->
+
+<div class="feature-card">
+
+<h2>📁 Records Manager</h2>
+
+<br>
+
+<input
+type="text"
+id="recordName"
+placeholder="Document Name">
+
+<br><br>
+
+<input
+type="text"
+id="recordCategory"
+placeholder="Category">
+
+<br><br>
+
+<input
+type="text"
+id="recordRef"
+placeholder="Reference Number">
+
+<br><br>
+
+<button
+class="btn-primary"
+onclick="addRecord()">
+Save Record
+</button>
+
+<br><br>
+
+<div id="recordsContainer">
+
+</div>
+
+</div>
+
+<br><br>
+
+<div style="text-align:center;">
+
+<button
+class="btn-outline"
+onclick="logoutUser()">
+Logout
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
